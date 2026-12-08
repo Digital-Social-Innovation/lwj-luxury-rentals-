@@ -1,0 +1,1281 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LWJ Car Rental — Drive Your Journey. Luxury. Comfort. Freedom.</title>
+  <meta name="description" content="Experience exceptional journeys with LWJ Car Rental in South Africa. Premium self-drive and chauffeur-driven luxury vehicle rentals, airport transfers, corporate travel, and special occasions.">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-black': '#050505',
+        'dark-charcoal': '#151515',
+        'metallic-gold': '#D4AF62',
+        'champagne-gold': '#E8D5A3',
+        'white': '#FFFFFF',
+        'primary': '#D4AF62',
+        'on-primary': '#261A00',
+        'secondary': '#E8D5A3',
+        'on-secondary': '#231B00',
+        'surface': '#050505',
+        'surface-container': '#151515',
+        'surface-container-high': '#1C1B1B',
+        'surface-container-highest': '#313030',
+        'on-surface': '#FFFFFF',
+        'on-surface-variant': '#ADABAA',
+        'outline': '#7F7667',
+        'outline-variant': '#363023',
+        'success': '#6EE7B7',
+        'on-success': '#022C22',
+        'warning': '#FCD34D',
+        'on-warning': '#451A03',
+        'error': '#FF897D',
+        'on-error': '#410002',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '72px', letterSpacing: '-1px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.15px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '1.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '1.4px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '300ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'surface-exit': 'cubic-bezier(0.4, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&amp;family=Raleway:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    dialog::backdrop {
+      background-color: rgba(5, 5, 5, 0.85);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+
+  <div class="min-h-[1024px] flex flex-col bg-surface text-on-surface pb-24" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Navigation Bar -->
+    <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between gap-6">
+        <!-- Brand Logo -->
+        <a href="#home" class="flex items-center gap-3 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
+          <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="shrink-0">
+            <rect x="1" y="1" width="38" height="38" rx="4" stroke="#D4AF62" stroke-width="1.5"></rect>
+            <path d="M9 14L13.5 26L18 16L22.5 26L27 14" stroke="#D4AF62" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M29 14V22C29 24.2091 27.2091 26 25 26" stroke="#E8D5A3" stroke-width="1.75" stroke-linecap="round"></path>
+          </svg>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-headline text-title-md tracking-wider text-on-surface group-hover:text-primary transition-colors duration-state-change">LWJ CAR RENTAL</span>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm text-primary uppercase">Drive Your Journey</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-8">
+          <a href="#home" data-design-text-token="label-lg" class="text-label-lg uppercase text-on-surface hover:text-primary transition-colors duration-state-change">Home</a>
+          <a href="#fleet" data-design-text-token="label-lg" class="text-label-lg uppercase text-on-surface-variant hover:text-primary transition-colors duration-state-change">Our Fleet</a>
+          <a href="#services" data-design-text-token="label-lg" class="text-label-lg uppercase text-on-surface-variant hover:text-primary transition-colors duration-state-change">Services</a>
+          <a href="#about" data-design-text-token="label-lg" class="text-label-lg uppercase text-on-surface-variant hover:text-primary transition-colors duration-state-change">About Us</a>
+          <a href="#gallery" data-design-text-token="label-lg" class="text-label-lg uppercase text-on-surface-variant hover:text-primary transition-colors duration-state-change">Gallery</a>
+          <a href="#contact" data-design-text-token="label-lg" class="text-label-lg uppercase text-on-surface-variant hover:text-primary transition-colors duration-state-change">Contact</a>
+        </nav>
+
+        <!-- Header Actions -->
+        <div class="flex items-center gap-3">
+          <a href="#booking" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-sm bg-primary text-on-primary font-body uppercase tracking-wider transition-colors duration-state-change ease-state-change hover:bg-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span data-design-text-token="label-lg" class="text-label-lg">Book a Vehicle</span>
+          </a>
+
+          <button id="mobile-menu-open" type="button" aria-label="Open navigation menu" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container border border-outline-variant text-on-surface hover:border-primary hover:text-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1">
+
+      <!-- 1. Full-Screen Hero Section -->
+      <section id="home" class="relative min-h-[1024px] flex items-center bg-surface overflow-hidden border-b border-outline-variant" data-stitch-vh="min-h-[1024px]===min-h-screen">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBfPwuOPFqcj-taaizwOmKfPxT-tpKbDAlC3AIUb-fGUYmIDx5IRapkhhvN4-K6vB00OgMAHkVsoa9qPbj5MhOymzwf0WLpfWXypbJ-hI3D4mhs2YOQUf0igjLdPuoLY6NPafQkvc4S1U_LSbU0b-LOFcVQv9C-ISM6MLGIsw8tgSxnRB8o1MyFywXMPrDZbqaz1qC7bAQzh2Axmbsacu0V79D0nCxYnY0MqRAsC-jEYIqYwK12kuf-pbO_4Q" alt="Luxury black Mercedes-Benz executive sedan parked at night" class="absolute inset-0 w-full h-full object-cover object-center">
+        <div class="absolute inset-0 bg-gradient-to-r from-surface via-surface/85 to-surface/35"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-surface/60"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-6 py-24 w-full">
+          <div class="max-w-2xl flex flex-col gap-6">
+            <span data-design-text-token="label-lg" class="text-label-lg uppercase text-primary tracking-widest">
+              South Africa · Executive &amp; Luxury Mobility
+            </span>
+
+            <h1 data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+              LWJ CAR RENTAL
+            </h1>
+
+            <div class="flex flex-col gap-2">
+              <p data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-primary italic">
+                “Drive Your Journey.”
+              </p>
+              <p data-design-text-token="title-lg" class="font-title text-title-lg text-secondary tracking-wider uppercase">
+                “Luxury. Comfort. Freedom.”
+              </p>
+            </div>
+
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty">
+              Experience exceptional journeys with LWJ Car Rental. Discover comfort, style and convenience with our premium vehicle rental services.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <a href="#fleet" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-sm bg-surface-container border border-primary text-primary font-body uppercase tracking-wider transition-colors duration-state-change ease-state-change hover:bg-primary hover:text-on-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <span data-design-text-token="label-lg" class="text-label-lg">Explore Our Fleet</span>
+              </a>
+
+              <a href="#booking" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-sm bg-primary text-on-primary font-body uppercase tracking-wider transition-colors duration-state-change ease-state-change hover:bg-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <span data-design-text-token="label-lg" class="text-label-lg">Book a Vehicle</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Our Vehicles / Fleet Section -->
+      <section id="fleet" class="py-20 bg-surface border-b border-outline-variant">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col gap-10">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+            <div class="flex flex-col gap-3 max-w-2xl">
+              <span data-design-text-token="label-lg" class="text-label-lg uppercase text-primary">Curated Collection</span>
+              <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile md:text-display-md text-on-surface text-balance">
+                Our Vehicles &amp; Fleet
+              </h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                Explore our vehicle categories below. All vehicle specifications, daily rates, and availability statuses are managed directly by the LWJ Car Rental administrator.
+              </p>
+            </div>
+
+            <a href="#booking" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2.5 px-5 py-3 rounded-sm bg-surface-container border border-outline-variant text-on-surface font-body uppercase tracking-wider transition-colors duration-state-change hover:border-primary hover:text-primary self-start md:self-auto">
+              <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">calendar_month</span>
+              <span data-design-text-token="label-lg" class="text-label-lg">Request Availability</span>
+            </a>
+          </div>
+
+          <!-- Category Filter Tabs -->
+          <div role="tablist" aria-label="Vehicle categories" class="flex flex-wrap items-center gap-2 border-b border-outline-variant pb-4">
+            <button type="button" role="tab" aria-selected="true" data-category="All" class="fleet-tab px-4 py-2 rounded-sm bg-primary text-on-primary text-label-lg uppercase transition-colors duration-state-change">All</button>
+            <button type="button" role="tab" aria-selected="false" data-category="Luxury Vehicles" class="fleet-tab px-4 py-2 rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant hover:border-primary hover:text-primary text-label-lg uppercase transition-colors duration-state-change">Luxury Vehicles</button>
+            <button type="button" role="tab" aria-selected="false" data-category="Executive Vehicles" class="fleet-tab px-4 py-2 rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant hover:border-primary hover:text-primary text-label-lg uppercase transition-colors duration-state-change">Executive Vehicles</button>
+            <button type="button" role="tab" aria-selected="false" data-category="SUVs" class="fleet-tab px-4 py-2 rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant hover:border-primary hover:text-primary text-label-lg uppercase transition-colors duration-state-change">SUVs</button>
+            <button type="button" role="tab" aria-selected="false" data-category="Premium Family Vehicles" class="fleet-tab px-4 py-2 rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant hover:border-primary hover:text-primary text-label-lg uppercase transition-colors duration-state-change">Premium Family Vehicles</button>
+            <button type="button" role="tab" aria-selected="false" data-category="Chauffeur-Driven Vehicles" class="fleet-tab px-4 py-2 rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant hover:border-primary hover:text-primary text-label-lg uppercase transition-colors duration-state-change">Chauffeur-Driven Vehicles</button>
+          </div>
+
+          <!-- Fleet Grid (Populated via JS with Owner-Editable Data) -->
+          <div id="fleet-grid" class="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch">
+            <!-- Fleet cards rendered here -->
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Our Services Section -->
+      <section id="services" class="py-20 bg-surface-container border-b border-outline-variant">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col gap-12">
+          <div class="flex flex-col gap-3 max-w-2xl">
+            <span data-design-text-token="label-lg" class="text-label-lg uppercase text-primary">Tailored Mobility</span>
+            <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile md:text-display-md text-on-surface text-balance">
+              Our Services
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+              Every journey is supported by dedicated hospitality, immaculate presentation, and flexible travel arrangements.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
+            <!-- Service 1 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface border border-outline-variant rounded p-6 flex flex-col gap-4 transition-colors duration-state-change hover:border-primary h-full">
+              <header class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-headline-md text-primary" aria-hidden="true">key</span>
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Self-Drive Rentals</h3>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                Enjoy the freedom of exploring your destination at your own pace.
+              </p>
+            </article>
+
+            <!-- Service 2 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface border border-outline-variant rounded p-6 flex flex-col gap-4 transition-colors duration-state-change hover:border-primary h-full">
+              <header class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-headline-md text-primary" aria-hidden="true">airline_seat_recline_extra</span>
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Chauffeur-Driven Services</h3>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                Travel comfortably with professional chauffeur-driven transportation.
+              </p>
+            </article>
+
+            <!-- Service 3 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface border border-outline-variant rounded p-6 flex flex-col gap-4 transition-colors duration-state-change hover:border-primary h-full">
+              <header class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-headline-md text-primary" aria-hidden="true">flight_land</span>
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Airport Transfers</h3>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                Convenient transportation to and from airports.
+              </p>
+            </article>
+
+            <!-- Service 4 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface border border-outline-variant rounded p-6 flex flex-col gap-4 transition-colors duration-state-change hover:border-primary h-full">
+              <header class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-headline-md text-primary" aria-hidden="true">business_center</span>
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Corporate Rentals</h3>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                Premium transportation solutions for business professionals and corporate clients.
+              </p>
+            </article>
+
+            <!-- Service 5 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface border border-outline-variant rounded p-6 flex flex-col gap-4 transition-colors duration-state-change hover:border-primary h-full">
+              <header class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-headline-md text-primary" aria-hidden="true">celebration</span>
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Special Occasions</h3>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                Luxury transportation for weddings, celebrations, events and special occasions.
+              </p>
+            </article>
+
+            <!-- Service 6 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface border border-outline-variant rounded p-6 flex flex-col gap-4 transition-colors duration-state-change hover:border-primary h-full">
+              <header class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-headline-md text-primary" aria-hidden="true">verified_user</span>
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Private &amp; Executive Travel</h3>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                Exclusive travel experiences for clients who appreciate comfort and style.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Online Booking Request System -->
+      <section id="booking" class="py-20 bg-surface border-b border-outline-variant">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col gap-10">
+          <div class="flex flex-col gap-3 max-w-2xl">
+            <span data-design-text-token="label-lg" class="text-label-lg uppercase text-primary">Reservations &amp; Enquiries</span>
+            <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile md:text-display-md text-on-surface text-balance">
+              Request a Vehicle Booking
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+              Complete your journey details below. All submissions are treated as booking requests until our team confirms vehicle availability and final pricing.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
+            <!-- Booking Form -->
+            <form id="booking-form" novalidate class="lg:col-span-2 bg-surface-container border border-outline-variant rounded p-6 md:p-8 flex flex-col gap-6">
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Preferred Vehicle -->
+                <label class="flex flex-col gap-2 md:col-span-2">
+                  <span data-design-text-token="label-lg" class="text-label-lg text-secondary uppercase">Preferred Vehicle</span>
+                  <select id="booking-vehicle" required class="w-full px-4 py-3 rounded-sm bg-surface-container-high border border-outline-variant text-on-surface font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+                    <!-- Options synced with fleet -->
+                  </select>
+                </label>
+
+                <!-- Service Type -->
+                <div class="flex flex-col gap-2 md:col-span-2">
+                  <span data-design-text-token="label-lg" class="text-label-lg text-secondary uppercase">Service Type</span>
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <label class="flex items-center gap-3 p-3.5 rounded-sm bg-surface-container-high border border-outline-variant cursor-pointer hover:border-primary transition-colors duration-state-change">
+                      <input type="radio" name="serviceType" value="Self-Drive" checked class="text-primary focus:ring-primary bg-surface border-outline">
+                      <span data-design-text-token="body-md" class="text-body-md text-on-surface">Self-Drive Rental</span>
+                    </label>
+                    <label class="flex items-center gap-3 p-3.5 rounded-sm bg-surface-container-high border border-outline-variant cursor-pointer hover:border-primary transition-colors duration-state-change">
+                      <input type="radio" name="serviceType" value="Chauffeur-Driven" class="text-primary focus:ring-primary bg-surface border-outline">
+                      <span data-design-text-token="body-md" class="text-body-md text-on-surface">Chauffeur-Driven Service</span>
+                    </label>
+                  </div>
+                </div>
+
+                <!-- Rental Start Date -->
+                <label class="flex flex-col gap-2">
+                  <span data-design-text-token="label-lg" class="text-label-lg text-secondary uppercase">Rental Start Date</span>
+                  <input id="booking-start" type="date" required class="w-full px-4 py-3 rounded-sm bg-surface-container-high border border-outline-variant text-on-surface font-mono text-mono-md focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+                </label>
+
+                <!-- Return Date -->
+                <label class="flex flex-col gap-2">
+                  <span data-design-text-token="label-lg" class="text-label-lg text-secondary uppercase">Return Date</span>
+                  <input id="booking-end" type="date" required class="w-full px-4 py-3 rounded-sm bg-surface-container-high border border-outline-variant text-on-surface font-mono text-mono-md focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+                </label>
+
+                <!-- Pickup Location -->
+                <label class="flex flex-col gap-2">
+                  <span data-design-text-token="label-lg" class="text-label-lg text-secondary uppercase">Pickup Location</span>
+                  <input id="booking-pickup" type="text" required placeholder="e.g. O.R. Tambo Airport or Sandton" class="w-full px-4 py-3 rounded-sm bg-surface-container-high border border-outline-variant text-on-surface placeholder-on-surface-variant font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+                </label>
+
+                <!-- Drop-off Location -->
+                <label class="flex flex-col gap-2">
+                  <span data-design-text-token="label-lg" class="text-label-lg text-secondary uppercase">Drop-Off Location</span>
+                  <input id="booking-dropoff" type="text" required placeholder="e.g. Cape Town International or Hotel" class="w-full px-4 py-3 rounded-sm bg-surface-container-high border border-outline-variant text-on-surface placeholder-on-surface-variant font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+                </label>
+
+                <!-- Full Name -->
+                <label class="flex flex-col gap-2">
+                  <span data-design-text-token="label-lg" class="text-label-lg text-secondary uppercase">Full Name</span>
+                  <input id="booking-name" type="text" required placeholder="Enter your full name" class="w-full px-4 py-3 rounded-sm bg-surface-container-high border border-outline-variant text-on-surface placeholder-on-surface-variant font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+                </label>
+
+                <!-- WhatsApp Number -->
+                <label class="flex flex-col gap-2">
+                  <span data-design-text-token="label-lg" class="text-label-lg text-secondary uppercase">WhatsApp Number</span>
+                  <input id="booking-whatsapp" type="tel" inputmode="tel" required placeholder="+27 ..." class="w-full px-4 py-3 rounded-sm bg-surface-container-high border border-outline-variant text-on-surface placeholder-on-surface-variant font-mono text-mono-md focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+                </label>
+
+                <!-- Email Address -->
+                <label class="flex flex-col gap-2 md:col-span-2">
+                  <span data-design-text-token="label-lg" class="text-label-lg text-secondary uppercase">Email Address</span>
+                  <input id="booking-email" type="email" inputmode="email" required placeholder="you@domain.co.za" class="w-full px-4 py-3 rounded-sm bg-surface-container-high border border-outline-variant text-on-surface placeholder-on-surface-variant font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+                </label>
+
+                <!-- Additional Requirements -->
+                <label class="flex flex-col gap-2 md:col-span-2">
+                  <span data-design-text-token="label-lg" class="text-label-lg text-secondary uppercase">Additional Requirements</span>
+                  <textarea id="booking-notes" rows="3" placeholder="Flight number, wedding ribbon colour, child seat, or bespoke itinerary notes..." class="w-full px-4 py-3 rounded-sm bg-surface-container-high border border-outline-variant text-on-surface placeholder-on-surface-variant font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none"></textarea>
+                </label>
+              </div>
+
+              <div id="booking-error" role="alert" class="hidden p-4 rounded-sm bg-error/15 border border-error text-error text-body-sm"></div>
+
+              <div class="flex flex-wrap items-center justify-between gap-4 pt-2 border-t border-outline-variant">
+                <p data-design-text-token="body-sm" class="text-body-sm text-on-surface-variant">
+                  No payment is taken online. Availability &amp; pricing are confirmed directly.
+                </p>
+                <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-sm bg-primary text-on-primary font-body uppercase tracking-wider transition-colors duration-state-change ease-state-change hover:bg-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                  <span data-design-text-token="label-lg" class="text-label-lg">Submit Booking Request</span>
+                </button>
+              </div>
+            </form>
+
+            <!-- Live Booking Summary Card -->
+            <aside class="bg-surface-container border border-outline-variant rounded p-6 flex flex-col gap-6">
+              <div class="border-b border-outline-variant pb-4">
+                <span data-design-text-token="label-sm" class="text-label-sm uppercase text-primary">Request Summary</span>
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface mt-1">Your Journey</h3>
+              </div>
+
+              <dl class="flex flex-col gap-4 text-body-sm">
+                <div class="flex justify-between gap-4 border-b border-outline-variant pb-3">
+                  <dt class="text-on-surface-variant">Vehicle</dt>
+                  <dd id="summary-vehicle" class="text-on-surface font-semibold text-right">Select a vehicle</dd>
+                </div>
+                <div class="flex justify-between gap-4 border-b border-outline-variant pb-3">
+                  <dt class="text-on-surface-variant">Service</dt>
+                  <dd id="summary-service" class="text-primary font-semibold text-right">Self-Drive</dd>
+                </div>
+                <div class="flex justify-between gap-4 border-b border-outline-variant pb-3">
+                  <dt class="text-on-surface-variant">Dates</dt>
+                  <dd id="summary-dates" class="text-on-surface font-mono tabular-nums text-right">To be selected</dd>
+                </div>
+                <div class="flex justify-between gap-4 border-b border-outline-variant pb-3">
+                  <dt class="text-on-surface-variant">Pickup</dt>
+                  <dd id="summary-pickup" class="text-on-surface text-right">—</dd>
+                </div>
+                <div class="flex justify-between gap-4 border-b border-outline-variant pb-3">
+                  <dt class="text-on-surface-variant">Drop-Off</dt>
+                  <dd id="summary-dropoff" class="text-on-surface text-right">—</dd>
+                </div>
+                <div class="flex justify-between gap-4">
+                  <dt class="text-on-surface-variant">Status</dt>
+                  <dd class="text-secondary uppercase text-label-sm">Pending Confirmation</dd>
+                </div>
+              </dl>
+
+              <button id="summary-whatsapp-btn" type="button" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full inline-flex items-center justify-center gap-2.5 px-5 py-3 rounded-sm bg-surface-container border border-outline-variant text-on-surface font-body uppercase tracking-wider transition-colors duration-state-change hover:border-primary hover:text-primary">
+                <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">chat</span>
+                <span data-design-text-token="label-lg" class="text-label-lg">Send via WhatsApp</span>
+              </button>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. About LWJ Car Rental -->
+      <section id="about" class="py-20 bg-surface-container border-b border-outline-variant">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <div class="rounded overflow-hidden border border-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAyKJWFjslBs0b05U0AlUnkN4yTNOT_gnKWSOhbZ5H2AfN39n1Vox3y-AAqApK6YoyUJqBMEKAtJ7SOL_h8i9hRZNbJAF8cuNDJrp8WE-EnGSfop-R2qeP31vPhRdwW_NVYG1EthZ4rEZHQUIelZBynWA-zvDiT-2BUQMJ4rsSdHIEM3H90xJE5WHYrkP8Y3S5U2amMSh68597ewuf4KbSrM--h7mrFgVi8c_UAbKQmCnov4_KtQCiEwg" alt="Professional LWJ Car Rental chauffeur opening the door of a luxury black Mercedes-Benz" class="w-full h-96 object-cover">
+          </div>
+
+          <div class="flex flex-col gap-6">
+            <span data-design-text-token="label-lg" class="text-label-lg uppercase text-primary">Our Story &amp; Promise</span>
+            <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile md:text-display-md text-on-surface text-balance">
+              About LWJ Car Rental
+            </h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface text-pretty">
+              At LWJ Car Rental, we believe every journey deserves to be exceptional. Our mission is to provide comfortable, stylish and reliable vehicle rental experiences that allow our customers to travel with confidence.
+            </p>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+              Whether you&#39;re travelling for business, attending a special occasion or simply seeking a premium driving experience, LWJ Car Rental is committed to making every journey memorable.
+            </p>
+            <div class="pt-2">
+              <a href="#contact" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-sm bg-surface-container border border-primary text-primary font-body uppercase tracking-wider transition-colors duration-state-change ease-state-change hover:bg-primary hover:text-on-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <span data-design-text-token="label-lg" class="text-label-lg">Speak With Our Team</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Why Choose LWJ Car Rental -->
+      <section class="py-20 bg-surface border-b border-outline-variant">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col gap-12">
+          <div class="flex flex-col gap-3 max-w-2xl">
+            <span data-design-text-token="label-lg" class="text-label-lg uppercase text-primary">The LWJ Standard</span>
+            <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile md:text-display-md text-on-surface text-balance">
+              Why Choose LWJ Car Rental?
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="bg-surface-container border border-outline-variant rounded p-6 flex items-start gap-4 hover:border-primary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-headline-md text-primary shrink-0" aria-hidden="true">diamond</span>
+              <div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface mb-1">Luxury &amp; Comfort</h3>
+                <p data-design-text-token="body-sm" class="text-body-sm text-on-surface-variant">Refined interiors, quiet cabins, and immaculate presentation on every handover.</p>
+              </div>
+            </div>
+
+            <div class="bg-surface-container border border-outline-variant rounded p-6 flex items-start gap-4 hover:border-primary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-headline-md text-primary shrink-0" aria-hidden="true">workspace_premium</span>
+              <div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface mb-1">Professional Service</h3>
+                <p data-design-text-token="body-sm" class="text-body-sm text-on-surface-variant">Punctual, discreet chauffeurs and attentive client coordinators.</p>
+              </div>
+            </div>
+
+            <div class="bg-surface-container border border-outline-variant rounded p-6 flex items-start gap-4 hover:border-primary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-headline-md text-primary shrink-0" aria-hidden="true">directions_car</span>
+              <div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface mb-1">Stylish Vehicles</h3>
+                <p data-design-text-token="body-sm" class="text-body-sm text-on-surface-variant">Executive sedans, flagship SUVs, and luxury MPVs maintained to showroom standards.</p>
+              </div>
+            </div>
+
+            <div class="bg-surface-container border border-outline-variant rounded p-6 flex items-start gap-4 hover:border-primary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-headline-md text-primary shrink-0" aria-hidden="true">event_available</span>
+              <div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface mb-1">Convenient Booking</h3>
+                <p data-design-text-token="body-sm" class="text-body-sm text-on-surface-variant">Streamlined online request form with instant WhatsApp coordination.</p>
+              </div>
+            </div>
+
+            <div class="bg-surface-container border border-outline-variant rounded p-6 flex items-start gap-4 hover:border-primary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-headline-md text-primary shrink-0" aria-hidden="true">route</span>
+              <div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface mb-1">Personalised Travel Experiences</h3>
+                <p data-design-text-token="body-sm" class="text-body-sm text-on-surface-variant">Flexible pickup, drop-off, and bespoke arrangements for events and corporate itineraries.</p>
+              </div>
+            </div>
+
+            <div class="bg-surface-container border border-outline-variant rounded p-6 flex items-start gap-4 hover:border-primary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-headline-md text-primary shrink-0" aria-hidden="true">support_agent</span>
+              <div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface mb-1">Customer-Focused Service</h3>
+                <p data-design-text-token="body-sm" class="text-body-sm text-on-surface-variant">Direct human confirmation on every request so your expectations are met.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Gallery Section -->
+      <section id="gallery" class="py-20 bg-surface-container border-b border-outline-variant">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col gap-10">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+            <div class="flex flex-col gap-3 max-w-2xl">
+              <span data-design-text-token="label-lg" class="text-label-lg uppercase text-primary">@lwj_rentals</span>
+              <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile md:text-display-md text-on-surface text-balance">
+                Visual Gallery
+              </h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                Moments from executive arrivals, wedding processions, chauffeur handovers, and behind-the-scenes fleet preparation. Click any image to view full screen.
+              </p>
+            </div>
+
+            <a href="https://instagram.com/lwj_rentals" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2.5 px-5 py-3 rounded-sm bg-surface-container border border-outline-variant text-on-surface font-body uppercase tracking-wider transition-colors duration-state-change hover:border-primary hover:text-primary self-start md:self-auto">
+              <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">photo_camera</span>
+              <span data-design-text-token="label-lg" class="text-label-lg">Follow @lwj_rentals</span>
+            </a>
+          </div>
+
+          <!-- Masonry-style Grid -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <button type="button" data-gallery-src="../../images/hero_mercedes_night.jpg" data-gallery-caption="Evening Executive Arrival — Luxury Fleet" class="gallery-item group relative overflow-hidden rounded border border-outline-variant hover:border-primary transition-colors duration-state-change text-left">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBfPwuOPFqcj-taaizwOmKfPxT-tpKbDAlC3AIUb-fGUYmIDx5IRapkhhvN4-K6vB00OgMAHkVsoa9qPbj5MhOymzwf0WLpfWXypbJ-hI3D4mhs2YOQUf0igjLdPuoLY6NPafQkvc4S1U_LSbU0b-LOFcVQv9C-ISM6MLGIsw8tgSxnRB8o1MyFywXMPrDZbqaz1qC7bAQzh2Axmbsacu0V79D0nCxYnY0MqRAsC-jEYIqYwK12kuf-pbO_4Q" alt="Evening executive arrival luxury Mercedes-Benz" class="w-full h-72 object-cover transition-transform duration-surface-enter group-hover:scale-105">
+              <div class="p-4 bg-surface border-t border-outline-variant">
+                <span data-design-text-token="label-sm" class="text-label-sm uppercase text-primary">Luxury Photography</span>
+                <p data-design-text-token="title-md" class="text-title-md text-on-surface mt-0.5">Evening Executive Arrival</p>
+              </div>
+            </button>
+
+            <button type="button" data-gallery-src="../../images/gallery_wedding.jpg" data-gallery-caption="Wedding Transportation — Cape Winelands &amp; Estates" class="gallery-item group relative overflow-hidden rounded border border-outline-variant hover:border-primary transition-colors duration-state-change text-left">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCI3X-KQbXcYrH8ARO4I6__xP64a5g4c5mvgyzRLefUlNRz_yXwf1Qh-fsHeMSDV6yqcO4O3SN0AO4zi9v0gnUqtllGr9Llqk0kBTbNLXfgqEZXceOY5BJtqrOr7sNl8TzAI4GFrz257ENHAzabxGaFmYWRemwX0R70jM0XpPqDVBvSSUFnXd06eObj504XO3YkXH_mYHGvzANkgot8JBo4rPNzskY9Fuqm_xP-uBBVTTahmUVARO-3" alt="Black luxury wedding car with ivory ribbon" class="w-full h-72 object-cover transition-transform duration-surface-enter group-hover:scale-105">
+              <div class="p-4 bg-surface border-t border-outline-variant">
+                <span data-design-text-token="label-sm" class="text-label-sm uppercase text-primary">Special Occasions</span>
+                <p data-design-text-token="title-md" class="text-title-md text-on-surface mt-0.5">Wedding Transportation</p>
+              </div>
+            </button>
+
+            <button type="button" data-gallery-src="../../images/about_chauffeur.jpg" data-gallery-caption="Chauffeur Services — Dedicated Door-to-Door Hospitality" class="gallery-item group relative overflow-hidden rounded border border-outline-variant hover:border-primary transition-colors duration-state-change text-left">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAyKJWFjslBs0b05U0AlUnkN4yTNOT_gnKWSOhbZ5H2AfN39n1Vox3y-AAqApK6YoyUJqBMEKAtJ7SOL_h8i9hRZNbJAF8cuNDJrp8WE-EnGSfop-R2qeP31vPhRdwW_NVYG1EthZ4rEZHQUIelZBynWA-zvDiT-2BUQMJ4rsSdHIEM3H90xJE5WHYrkP8Y3S5U2amMSh68597ewuf4KbSrM--h7mrFgVi8c_UAbKQmCnov4_KtQCiEwg" alt="Chauffeur opening rear door of black sedan" class="w-full h-72 object-cover transition-transform duration-surface-enter group-hover:scale-105">
+              <div class="p-4 bg-surface border-t border-outline-variant">
+                <span data-design-text-token="label-sm" class="text-label-sm uppercase text-primary">Chauffeur Services</span>
+                <p data-design-text-token="title-md" class="text-title-md text-on-surface mt-0.5">Private Chauffeur Handover</p>
+              </div>
+            </button>
+
+            <button type="button" data-gallery-src="../../images/gallery_interior.jpg" data-gallery-caption="Customer Experience — Quilted Nappa Leather Cabin" class="gallery-item group relative overflow-hidden rounded border border-outline-variant hover:border-primary transition-colors duration-state-change text-left">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAOLjf5A0RcwzKtsygBsKIIOmXHFZ2VLjmpmx1MppTWgLx45xhTYhkpAKOJZanRXABym7SGnjlmWySyb6deOS9B27jENaQ6Y_rmGVfpjiQLVWsn1iByda-HpAwfzmcUuhmcIck5YqSZJh09Vj7uTqbF6OHunO-_O-QQ3n0UJ02KiIBduwwOd0-2wdSbN2JHGZEtA4yjLPaG3kAOCfzFxc64YHU1xY4Uq3ra08zJkDXih8fkrG5GsTjsQx0" alt="Luxury vehicle interior cabin with warm ambient lighting" class="w-full h-72 object-cover transition-transform duration-surface-enter group-hover:scale-105">
+              <div class="p-4 bg-surface border-t border-outline-variant">
+                <span data-design-text-token="label-sm" class="text-label-sm uppercase text-primary">Customer Experience</span>
+                <p data-design-text-token="title-md" class="text-title-md text-on-surface mt-0.5">Ambient Cabin Comfort</p>
+              </div>
+            </button>
+
+            <button type="button" data-gallery-src="../../images/fleet_luxury_suv.jpg" data-gallery-caption="Behind the Scenes — Twilight Fleet Staging" class="gallery-item group relative overflow-hidden rounded border border-outline-variant hover:border-primary transition-colors duration-state-change text-left">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCpIl4u6U_GItj3nwi0PleyoaVLR4t0xf8X_7pt7uqvd_4pEOixxT7y8VwnmWrFaDo_ixNQ2s1eOLn0nu3hZjqDaadkSgg6fZeVup-tE2TBWorn7O04afEPjHYSKY6xcPTmsjPLRjJ84Bugf55kiFXAWEae5aQ5m1QdibLzqA3vKbQItv6FPi9cw2LZqLahWrlV09phLQlhOdkCfvE6G1zQFMgkzIEMj7dEGCyJ0ZMlKGsmS3qPJrMigw" alt="Luxury black SUV staged in architectural courtyard" class="w-full h-72 object-cover transition-transform duration-surface-enter group-hover:scale-105">
+              <div class="p-4 bg-surface border-t border-outline-variant">
+                <span data-design-text-token="label-sm" class="text-label-sm uppercase text-primary">Behind the Scenes</span>
+                <p data-design-text-token="title-md" class="text-title-md text-on-surface mt-0.5">Twilight Fleet Staging</p>
+              </div>
+            </button>
+
+            <button type="button" data-gallery-src="../../images/fleet_premium_family.jpg" data-gallery-caption="VIP Group &amp; Airport Transfers" class="gallery-item group relative overflow-hidden rounded border border-outline-variant hover:border-primary transition-colors duration-state-change text-left">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDEo94SPWKxGEWsNCbXNxoN-Dn-5ixkjakexgAHbRMI6oS_vZcgBSmPj9A-cb0xce5kR06gNKmrcJE5J8RkUQHgtblNTsMqb-kx3JYj8jShafGgvAoW08QZwTmJ7kw-SejFmCmPjoRIA_eQ2YMdUg5tX-oisZC60f7OQTpU7epBiTLJ2I0oVIe0LyuXQjnKYF4EAFEoz7vqIdUCApbdzuQxsWcPk9Agw51ckHw7jFw1tqcDrOlA2NPnPK1Bfy1f" alt="Executive MPV at boutique hotel entrance" class="w-full h-72 object-cover transition-transform duration-surface-enter group-hover:scale-105">
+              <div class="p-4 bg-surface border-t border-outline-variant">
+                <span data-design-text-token="label-sm" class="text-label-sm uppercase text-primary">Executive Travel</span>
+                <p data-design-text-token="title-md" class="text-title-md text-on-surface mt-0.5">Boutique Hotel Transfers</p>
+              </div>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. Contact Us Section -->
+      <section id="contact" class="py-20 bg-surface">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+          <!-- Contact Details -->
+          <div class="lg:col-span-5 flex flex-col gap-6">
+            <span data-design-text-token="label-lg" class="text-label-lg uppercase text-primary">Get in Touch</span>
+            <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile md:text-display-md text-on-surface text-balance">
+              Contact Us
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+              Reach out for bespoke itineraries, corporate accounts, or immediate WhatsApp assistance. Contact details are editable by the business administrator.
+            </p>
+
+            <div class="bg-surface-container border border-outline-variant rounded p-6 flex flex-col gap-5">
+              <div class="flex items-start gap-3.5">
+                <span class="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">call</span>
+                <div>
+                  <span data-design-text-token="label-sm" class="text-label-sm uppercase text-on-surface-variant">Contact Number</span>
+                  <p id="contact-phone-display" data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface mt-0.5">Editable in Admin Dashboard</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3.5">
+                <span class="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">mail</span>
+                <div>
+                  <span data-design-text-token="label-sm" class="text-label-sm uppercase text-on-surface-variant">Email Address</span>
+                  <p id="contact-email-display" data-design-text-token="body-md" class="text-body-md text-on-surface mt-0.5">Editable in Admin Dashboard</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3.5">
+                <span class="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">location_on</span>
+                <div>
+                  <span data-design-text-token="label-sm" class="text-label-sm uppercase text-on-surface-variant">Business Location</span>
+                  <p id="contact-location-display" data-design-text-token="body-md" class="text-body-md text-on-surface mt-0.5">South Africa (Editable in Admin)</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3.5">
+                <span class="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">photo_camera</span>
+                <div>
+                  <span data-design-text-token="label-sm" class="text-label-sm uppercase text-on-surface-variant">Instagram</span>
+                  <a href="https://instagram.com/lwj_rentals" target="_blank" rel="noopener noreferrer" class="block text-body-md text-primary hover:text-secondary mt-0.5">@lwj_rentals</a>
+                </div>
+              </div>
+
+              <button id="contact-whatsapp-btn" type="button" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-sm bg-primary text-on-primary font-body uppercase tracking-wider transition-colors duration-state-change ease-state-change hover:bg-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                <span data-design-text-token="label-lg" class="text-label-lg">Chat on WhatsApp</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <form id="contact-form" novalidate class="lg:col-span-7 bg-surface-container border border-outline-variant rounded p-6 md:p-8 flex flex-col gap-6">
+            <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Send an Enquiry</h3>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <label class="flex flex-col gap-2">
+                <span data-design-text-token="label-lg" class="text-label-lg text-secondary uppercase">Full Name</span>
+                <input id="contact-name" type="text" required placeholder="Your full name" class="w-full px-4 py-3 rounded-sm bg-surface-container-high border border-outline-variant text-on-surface placeholder-on-surface-variant font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+              </label>
+
+              <label class="flex flex-col gap-2">
+                <span data-design-text-token="label-lg" class="text-label-lg text-secondary uppercase">Phone Number</span>
+                <input id="contact-phone" type="tel" inputmode="tel" required placeholder="+27 ..." class="w-full px-4 py-3 rounded-sm bg-surface-container-high border border-outline-variant text-on-surface placeholder-on-surface-variant font-mono text-mono-md focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+              </label>
+
+              <label class="flex flex-col gap-2 md:col-span-2">
+                <span data-design-text-token="label-lg" class="text-label-lg text-secondary uppercase">Email Address</span>
+                <input id="contact-email" type="email" inputmode="email" required placeholder="you@domain.co.za" class="w-full px-4 py-3 rounded-sm bg-surface-container-high border border-outline-variant text-on-surface placeholder-on-surface-variant font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+              </label>
+
+              <label class="flex flex-col gap-2 md:col-span-2">
+                <span data-design-text-token="label-lg" class="text-label-lg text-secondary uppercase">Subject</span>
+                <input id="contact-subject" type="text" required placeholder="e.g. Corporate Account or Wedding Enquiry" class="w-full px-4 py-3 rounded-sm bg-surface-container-high border border-outline-variant text-on-surface placeholder-on-surface-variant font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+              </label>
+
+              <label class="flex flex-col gap-2 md:col-span-2">
+                <span data-design-text-token="label-lg" class="text-label-lg text-secondary uppercase">Message</span>
+                <textarea id="contact-message" rows="4" required placeholder="How may we assist with your journey?" class="w-full px-4 py-3 rounded-sm bg-surface-container-high border border-outline-variant text-on-surface placeholder-on-surface-variant font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none"></textarea>
+              </label>
+            </div>
+
+            <div id="contact-feedback" role="status" class="hidden p-4 rounded-sm border text-body-sm"></div>
+
+            <div class="flex justify-end">
+              <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-sm bg-primary text-on-primary font-body uppercase tracking-wider transition-colors duration-state-change ease-state-change hover:bg-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <span data-design-text-token="label-lg" class="text-label-lg">Send Message</span>
+              </button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- 9. Footer -->
+    <footer class="bg-surface border-t border-outline-variant py-16">
+      <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+        <!-- Brand -->
+        <div class="flex flex-col gap-4">
+          <div class="flex items-center gap-3">
+            <svg width="36" height="36" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect x="1" y="1" width="38" height="38" rx="4" stroke="#D4AF62" stroke-width="1.5"></rect>
+              <path d="M9 14L13.5 26L18 16L22.5 26L27 14" stroke="#D4AF62" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M29 14V22C29 24.2091 27.2091 26 25 26" stroke="#E8D5A3" stroke-width="1.75" stroke-linecap="round"></path>
+            </svg>
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">LWJ Car Rental</span>
+          </div>
+          <p data-design-text-token="body-md" class="text-body-md text-primary italic">Drive Your Journey.</p>
+          <p data-design-text-token="label-sm" class="text-label-sm uppercase text-secondary">Luxury. Comfort. Freedom.</p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="flex flex-col gap-3">
+          <h4 data-design-text-token="label-lg" class="text-label-lg uppercase text-primary mb-1">Navigation</h4>
+          <a href="#home" class="text-body-sm text-on-surface-variant hover:text-primary">Home</a>
+          <a href="#fleet" class="text-body-sm text-on-surface-variant hover:text-primary">Our Fleet</a>
+          <a href="#services" class="text-body-sm text-on-surface-variant hover:text-primary">Services</a>
+          <a href="#about" class="text-body-sm text-on-surface-variant hover:text-primary">About Us</a>
+          <a href="#gallery" class="text-body-sm text-on-surface-variant hover:text-primary">Gallery</a>
+          <a href="#contact" class="text-body-sm text-on-surface-variant hover:text-primary">Contact</a>
+        </div>
+
+        <!-- Services -->
+        <div class="flex flex-col gap-3">
+          <h4 data-design-text-token="label-lg" class="text-label-lg uppercase text-primary mb-1">Our Services</h4>
+          <a href="#services" class="text-body-sm text-on-surface-variant hover:text-primary">Self-Drive Rentals</a>
+          <a href="#services" class="text-body-sm text-on-surface-variant hover:text-primary">Chauffeur-Driven Services</a>
+          <a href="#services" class="text-body-sm text-on-surface-variant hover:text-primary">Airport Transfers</a>
+          <a href="#services" class="text-body-sm text-on-surface-variant hover:text-primary">Corporate Rentals</a>
+          <a href="#services" class="text-body-sm text-on-surface-variant hover:text-primary">Special Occasions</a>
+        </div>
+
+        <!-- Connect -->
+        <div class="flex flex-col gap-3">
+          <h4 data-design-text-token="label-lg" class="text-label-lg uppercase text-primary mb-1">Connect</h4>
+          <p id="footer-location" class="text-body-sm text-on-surface-variant">South Africa</p>
+          <a href="https://instagram.com/lwj_rentals" target="_blank" rel="noopener noreferrer" class="text-body-sm text-on-surface-variant hover:text-primary">Instagram: @lwj_rentals</a>
+          <button id="footer-whatsapp-btn" type="button" class="text-left text-body-sm text-primary hover:text-secondary">WhatsApp Concierge</button>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-6 mt-12 pt-8 border-t border-outline-variant flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p data-design-text-token="body-sm" class="text-body-sm text-on-surface-variant">
+          © 2026 LWJ Car Rental. All rights reserved.
+        </p>
+        <p data-design-text-token="body-sm" class="text-body-sm text-on-surface-variant">
+          South Africa · Luxury &amp; Executive Vehicle Rentals
+        </p>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Floating WhatsApp Button -->
+  <button id="floating-whatsapp-btn" type="button" aria-label="Enquire via WhatsApp" class="fixed bottom-6 right-6 z-40 inline-flex items-center gap-2.5 px-5 py-3.5 rounded-full bg-primary text-on-primary shadow-lg border border-secondary hover:bg-secondary transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+    <span data-design-text-token="label-lg" class="text-label-lg uppercase">WhatsApp</span>
+  </button>
+
+  <!-- Vehicle Details Modal -->
+  <dialog id="vehicle-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" class="bg-surface-container border border-outline-variant text-on-surface rounded-md p-6 max-w-2xl w-full">
+    <header class="flex items-start justify-between gap-4 border-b border-outline-variant pb-4 mb-5">
+      <div>
+        <span id="modal-vehicle-category" data-design-text-token="label-sm" class="text-label-sm uppercase text-primary"></span>
+        <h2 id="modal-vehicle-name" data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface mt-1"></h2>
+      </div>
+      <button id="vehicle-modal-close" type="button" aria-label="Close dialog" class="inline-flex items-center justify-center w-9 h-9 rounded-full border border-outline-variant text-on-surface hover:border-primary hover:text-primary">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+      </button>
+    </header>
+
+    <div class="flex flex-col gap-5 mb-6">
+      <img id="modal-vehicle-img" src alt class="w-full h-64 object-cover rounded-sm border border-outline-variant">
+      <p id="modal-vehicle-desc" data-design-text-token="body-md" class="text-body-md text-on-surface-variant"></p>
+      <div id="modal-vehicle-specs" class="grid grid-cols-2 sm:grid-cols-4 gap-3"></div>
+    </div>
+
+    <footer class="flex flex-wrap items-center justify-end gap-3 pt-4 border-t border-outline-variant">
+      <button id="modal-vehicle-whatsapp" type="button" class="px-5 py-2.5 rounded-sm border border-outline-variant text-on-surface hover:border-primary hover:text-primary">
+        <span data-design-text-token="label-lg" class="text-label-lg uppercase">Enquire on WhatsApp</span>
+      </button>
+      <button id="modal-vehicle-book" type="button" class="px-5 py-2.5 rounded-sm bg-primary text-on-primary hover:bg-secondary">
+        <span data-design-text-token="label-lg" class="text-label-lg uppercase">Book Now</span>
+      </button>
+    </footer>
+  </dialog>
+
+  <!-- Booking Confirmation Modal -->
+  <dialog id="booking-confirm-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" class="bg-surface-container border border-outline-variant text-on-surface rounded-md p-6 max-w-lg w-full">
+    <header class="flex items-start justify-between gap-4 border-b border-outline-variant pb-4 mb-4">
+      <div>
+        <span data-design-text-token="label-sm" class="text-label-sm uppercase text-primary">Request Logged</span>
+        <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface mt-1">Booking Request Received</h2>
+      </div>
+      <button id="confirm-modal-close" type="button" aria-label="Close dialog" class="inline-flex items-center justify-center w-9 h-9 rounded-full border border-outline-variant text-on-surface hover:border-primary hover:text-primary">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <div class="flex flex-col gap-4 mb-6">
+      <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant">
+        Thank you. Your booking request has been saved for administrator review. Please note that reservations are confirmed only once LWJ Car Rental verifies availability and pricing.
+      </p>
+      <div id="confirm-summary-box" class="p-4 rounded-sm bg-surface-container-high border border-outline-variant text-body-sm text-on-surface"></div>
+    </div>
+    <footer class="flex flex-wrap items-center justify-end gap-3 pt-4 border-t border-outline-variant">
+      <button id="confirm-modal-done" type="button" class="px-5 py-2.5 rounded-sm border border-outline-variant text-on-surface hover:border-primary">
+        <span data-design-text-token="label-lg" class="text-label-lg uppercase">Close</span>
+      </button>
+      <a id="confirm-whatsapp-link" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-sm bg-primary text-on-primary hover:bg-secondary">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+        <span data-design-text-token="label-lg" class="text-label-lg uppercase">Send via WhatsApp</span>
+      </a>
+    </footer>
+  </dialog>
+
+  <!-- Gallery Lightbox Modal -->
+  <dialog id="gallery-modal" class="bg-surface border border-outline-variant text-on-surface rounded-md p-4 max-w-4xl w-full">
+    <div class="flex items-center justify-between pb-3 mb-3 border-b border-outline-variant">
+      <p id="gallery-modal-caption" data-design-text-token="title-md" class="font-headline text-title-md text-on-surface"></p>
+      <button id="gallery-modal-close" type="button" aria-label="Close image viewer" class="inline-flex items-center justify-center w-9 h-9 rounded-full border border-outline-variant text-on-surface hover:border-primary hover:text-primary">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+      </button>
+    </div>
+    <img id="gallery-modal-img" src alt class="w-full max-h-[768px] object-contain rounded-sm" data-stitch-vh="max-h-[768px]===max-h-[75vh]">
+  </dialog>
+
+  <!-- Mobile Navigation Drawer -->
+  <dialog id="mobile-drawer" data-component-id="modal-drawer" data-component-type="modal" data-component-variant="drawer" class="bg-surface-container border-l border-outline-variant text-on-surface p-6 max-w-xs w-full h-full ml-auto m-0">
+    <header class="flex items-center justify-between pb-4 border-b border-outline-variant mb-6">
+      <span data-design-text-token="title-lg" class="font-headline text-title-lg text-primary">LWJ Car Rental</span>
+      <button id="mobile-menu-close" type="button" aria-label="Close navigation menu" class="inline-flex items-center justify-center w-9 h-9 rounded-full border border-outline-variant text-on-surface">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <nav class="flex flex-col gap-4">
+      <a href="#home" class="mobile-nav-link text-body-lg text-on-surface hover:text-primary">Home</a>
+      <a href="#fleet" class="mobile-nav-link text-body-lg text-on-surface hover:text-primary">Our Fleet</a>
+      <a href="#services" class="mobile-nav-link text-body-lg text-on-surface hover:text-primary">Services</a>
+      <a href="#about" class="mobile-nav-link text-body-lg text-on-surface hover:text-primary">About Us</a>
+      <a href="#gallery" class="mobile-nav-link text-body-lg text-on-surface hover:text-primary">Gallery</a>
+      <a href="#contact" class="mobile-nav-link text-body-lg text-on-surface hover:text-primary">Contact</a>
+      <a href="#booking" class="mobile-nav-link mt-4 inline-flex items-center justify-center px-5 py-3 rounded-sm bg-primary text-on-primary text-label-lg uppercase">Book a Vehicle</a>
+    </nav>
+  </dialog>
+
+  <script data-stitch-original-script="7d9008e63930203d===../../images/fleet_luxury_sedan.jpg|||e749ed9a61dcde5d===../../images/fleet_executive_sedan.jpg|||3d8fe6cde58f05e5===../../images/fleet_luxury_suv.jpg|||c1e30ecd4f905493===../../images/fleet_premium_family.jpg|||0274a4db36401d73===../../images/about_chauffeur.jpg">
+    (function () {
+      // Safe localStorage wrapper for sandboxed environments
+      function safeGet(key, fallback) {
+        try {
+          const raw = localStorage.getItem(key);
+          return raw ? JSON.parse(raw) : fallback;
+        } catch (e) {
+          return fallback;
+        }
+      }
+      function safeSet(key, val) {
+        try {
+          localStorage.setItem(key, JSON.stringify(val));
+        } catch (e) {}
+      }
+
+      // Default owner-editable fleet structure (no invented prices or availability)
+      const defaultFleet = [
+        {
+          id: 'veh-luxury-sedan',
+          name: 'Flagship Luxury Sedan (Editable Model)',
+          category: 'Luxury Vehicles',
+          passengers: '4 Passengers',
+          transmission: 'Automatic',
+          fuel: 'Petrol / Hybrid',
+          rate: 'Rate Editable in Admin',
+          availability: 'Confirm in Admin',
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrDoK7Fwp2_XC321wYmIAe_07uKAj8VLe3fCXGhMe9jMk8k3hTyKrcwjDOjNxA2Hpsi8fLSWwwLK4bxsy3dA-39SlZBR0cGA-nIKsVmtdkga4BLhorVGM3EKApwrCbHOyzNCXNOblrOj-0Z3CYsfEg3NS8pHyuN89u-f1UJoP1cFcqqOBSENqGsEaI2bQK0gIcOEmjQPGoxinhznpkBTQlBJhXXSRerSkB-P5ukQN--_I7PCZcaQY60MRF3hiQ',
+          description: 'Showroom-grade flagship luxury sedan slot. Business owner can edit exact model year, daily rate, and live availability in the Admin Dashboard.'
+        },
+        {
+          id: 'veh-executive-sedan',
+          name: 'Executive Business Sedan (Editable Model)',
+          category: 'Executive Vehicles',
+          passengers: '4 Passengers',
+          transmission: 'Automatic',
+          fuel: 'Petrol / Diesel',
+          rate: 'Rate Editable in Admin',
+          availability: 'Confirm in Admin',
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrB_XDXPjR0_2iKUyGzeJXAoYagVb-vZLAwglSJfqqN1WX96E04kMDWpYMuEmCkem8OyKjdqZehqMfprSNvrXnQTriNcIzYmkp4uDlhcXzpWre7bggkaWtqys2tlWAi4OpPLX51xPB6GuNPBEsKPfsU5GpSPLM3J9qogV-clPrBPGPH4Oz3gLf0BqjKVe_f-SVixfCVPyJrk5k9sF3qSOVdRWCb97ywrR3UGSC2-w6owjpiJFWhzqMBGsWRPl8JKkg',
+          description: 'Refined corporate and executive sedan slot tailored for business travel, airport transfers, and daily self-drive or chauffeur service.'
+        },
+        {
+          id: 'veh-luxury-suv',
+          name: 'Prestige Luxury SUV (Editable Model)',
+          category: 'SUVs',
+          passengers: '5–7 Passengers',
+          transmission: 'Automatic',
+          fuel: 'Diesel / Petrol',
+          rate: 'Rate Editable in Admin',
+          availability: 'Confirm in Admin',
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrCpIl4u6U_GItj3nwi0PleyoaVLR4t0xf8X_7pt7uqvd_4pEOixxT7y8VwnmWrFaDo_ixNQ2s1eOLn0nu3hZjqDaadkSgg6fZeVup-tE2TBWorn7O04afEPjHYSKY6xcPTmsjPLRjJ84Bugf55kiFXAWEae5aQ5m1QdibLzqA3vKbQItv6FPi9cw2LZqLahWrlV09phLQlhOdkCfvE6G1zQFMgkzIEMj7dEGCyJ0ZMlKGsmS3qPJrMigw',
+          description: 'Commanding luxury SUV slot ideal for long-distance South African touring, executive roadshows, and VIP arrivals.'
+        },
+        {
+          id: 'veh-family-tourer',
+          name: 'Executive Family & VIP Tourer (Editable Model)',
+          category: 'Premium Family Vehicles',
+          passengers: '7 Passengers',
+          transmission: 'Automatic',
+          fuel: 'Diesel',
+          rate: 'Rate Editable in Admin',
+          availability: 'Confirm in Admin',
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrDEo94SPWKxGEWsNCbXNxoN-Dn-5ixkjakexgAHbRMI6oS_vZcgBSmPj9A-cb0xce5kR06gNKmrcJE5J8RkUQHgtblNTsMqb-kx3JYj8jShafGgvAoW08QZwTmJ7kw-SejFmCmPjoRIA_eQ2YMdUg5tX-oisZC60f7OQTpU7epBiTLJ2I0oVIe0LyuXQjnKYF4EAFEoz7vqIdUCApbdzuQxsWcPk9Agw51ckHw7jFw1tqcDrOlA2NPnPK1Bfy1f',
+          description: 'Spacious luxury MPV slot suited for family travel, private airport transfers, and chauffeur-driven group occasions.'
+        },
+        {
+          id: 'veh-chauffeur-flagship',
+          name: 'Chauffeur-Driven Flagship (Editable Model)',
+          category: 'Chauffeur-Driven Vehicles',
+          passengers: '3–4 Passengers',
+          transmission: 'Automatic',
+          fuel: 'Petrol',
+          rate: 'Rate Editable in Admin',
+          availability: 'Confirm in Admin',
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrAyKJWFjslBs0b05U0AlUnkN4yTNOT_gnKWSOhbZ5H2AfN39n1Vox3y-AAqApK6YoyUJqBMEKAtJ7SOL_h8i9hRZNbJAF8cuNDJrp8WE-EnGSfop-R2qeP31vPhRdwW_NVYG1EthZ4rEZHQUIelZBynWA-zvDiT-2BUQMJ4rsSdHIEM3H90xJE5WHYrkP8Y3S5U2amMSh68597ewuf4KbSrM--h7mrFgVi8c_UAbKQmCnov4_KtQCiEwg',
+          description: 'Dedicated chauffeur-driven executive vehicle for weddings, VIP guests, red-carpet events, and private city-to-city travel.'
+        }
+      ];
+
+      const settings = safeGet('lwj_settings', {
+        whatsappNumber: '',
+        contactPhone: 'Editable in Admin Dashboard',
+        contactEmail: 'Editable in Admin Dashboard',
+        businessLocation: 'South Africa (Editable in Admin)'
+      });
+
+      const fleet = safeGet('lwj_fleet', defaultFleet);
+
+      // Hydrate editable contact info
+      document.getElementById('contact-phone-display').textContent = settings.contactPhone;
+      document.getElementById('contact-email-display').textContent = settings.contactEmail;
+      document.getElementById('contact-location-display').textContent = settings.businessLocation;
+      document.getElementById('footer-location').textContent = settings.businessLocation;
+
+      // Helper for WhatsApp URL
+      function buildWhatsAppUrl(message) {
+        const cleanNum = (settings.whatsappNumber || '').replace(/[^0-9]/g, '');
+        const encoded = encodeURIComponent(message);
+        return cleanNum ? 'https://wa.me/' + cleanNum + '?text=' + encoded : 'https://wa.me/?text=' + encoded;
+      }
+
+      // Render Fleet
+      const fleetGrid = document.getElementById('fleet-grid');
+      const vehicleSelect = document.getElementById('booking-vehicle');
+      let activeCategory = 'All';
+
+      function populateVehicleSelect() {
+        vehicleSelect.innerHTML = '<option value="">Select your preferred vehicle...</option>';
+        fleet.forEach(function (v) {
+          const opt = document.createElement('option');
+          opt.value = v.name;
+          opt.textContent = v.name + ' — ' + v.category;
+          vehicleSelect.appendChild(opt);
+        });
+      }
+
+      function renderFleet() {
+        fleetGrid.innerHTML = '';
+        const filtered = activeCategory === 'All' ? fleet : fleet.filter(function (v) { return v.category === activeCategory; });
+
+        filtered.forEach(function (v) {
+          const card = document.createElement('article');
+          card.setAttribute('data-component-id', 'card-action');
+          card.setAttribute('data-component-type', 'card');
+          card.setAttribute('data-component-variant', 'action');
+          card.className = 'bg-surface-container border border-outline-variant rounded overflow-hidden flex flex-col justify-between transition-colors duration-state-change hover:border-primary h-full';
+
+          card.innerHTML =
+            '<div>' +
+              '<div class="relative overflow-hidden">' +
+                '<img src="' + v.image + '" alt="' + v.name + '" class="w-full h-64 object-cover">' +
+              '</div>' +
+              '<div class="p-6 flex flex-col gap-4">' +
+                '<header class="flex flex-wrap items-start justify-between gap-2">' +
+                  '<div class="min-w-0">' +
+                    '<span data-design-text-token="label-sm" class="text-label-sm uppercase text-primary">' + v.category + '</span>' +
+                    '<h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface mt-1">' + v.name + '</h3>' +
+                  '</div>' +
+                  '<span data-design-text-token="label-sm" class="px-2.5 py-1 rounded-sm bg-surface-container-high border border-outline-variant text-secondary font-body text-label-sm uppercase shrink-0">' + v.availability + '</span>' +
+                '</header>' +
+                '<div class="grid grid-cols-3 gap-3 py-3 border-y border-outline-variant text-body-sm text-on-surface-variant">' +
+                  '<div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">group</span><span>' + v.passengers + '</span></div>' +
+                  '<div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">settings</span><span>' + v.transmission + '</span></div>' +
+                  '<div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">local_gas_station</span><span>' + v.fuel + '</span></div>' +
+                '</div>' +
+                '<div class="flex items-center justify-between">' +
+                  '<span class="text-body-sm text-on-surface-variant">Daily Rate</span>' +
+                  '<span data-design-text-token="mono-md" class="font-mono text-mono-md text-primary">' + v.rate + '</span>' +
+                '</div>' +
+              '</div>' +
+            '</div>' +
+            '<footer class="px-6 pb-6 pt-2 flex flex-wrap items-center gap-2.5">' +
+              '<button type="button" data-action="details" class="min-w-36 flex-1 px-4 py-2.5 rounded-sm border border-outline-variant text-on-surface font-body uppercase tracking-wider hover:border-primary hover:text-primary transition-colors duration-state-change whitespace-nowrap"><span data-design-text-token="label-lg" class="text-label-lg">View Details</span></button>' +
+              '<button type="button" data-action="book" class="min-w-36 flex-1 px-4 py-2.5 rounded-sm bg-primary text-on-primary font-body uppercase tracking-wider hover:bg-secondary transition-colors duration-state-change whitespace-nowrap"><span data-design-text-token="label-lg" class="text-label-lg">Book Now</span></button>' +
+              '<button type="button" data-action="whatsapp" aria-label="Enquire on WhatsApp about ' + v.name + '" class="inline-flex items-center justify-center w-11 h-11 rounded-sm border border-outline-variant text-primary hover:border-primary transition-colors duration-state-change shrink-0"><span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span></button>' +
+            '</footer>';
+
+          card.querySelector('[data-action="details"]').addEventListener('click', function () {
+            openVehicleModal(v);
+          });
+          card.querySelector('[data-action="book"]').addEventListener('click', function () {
+            selectVehicleForBooking(v.name);
+          });
+          card.querySelector('[data-action="whatsapp"]').addEventListener('click', function () {
+            const msg = 'Hello LWJ Car Rental, I would like to enquire about availability and pricing for: ' + v.name + ' (' + v.category + ').';
+            window.open(buildWhatsAppUrl(msg), '_blank', 'noopener,noreferrer');
+          });
+
+          fleetGrid.appendChild(card);
+        });
+      }
+
+      // Category tabs
+      document.querySelectorAll('.fleet-tab').forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          activeCategory = tab.getAttribute('data-category');
+          document.querySelectorAll('.fleet-tab').forEach(function (t) {
+            const isSelected = t === tab;
+            t.setAttribute('aria-selected', isSelected ? 'true' : 'false');
+            t.className = isSelected
+              ? 'fleet-tab px-4 py-2 rounded-sm bg-primary text-on-primary text-label-lg uppercase transition-colors duration-state-change'
+              : 'fleet-tab px-4 py-2 rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant hover:border-primary hover:text-primary text-label-lg uppercase transition-colors duration-state-change';
+          });
+          renderFleet();
+        });
+      });
+
+      // Vehicle Details Modal
+      const vehicleModal = document.getElementById('vehicle-modal');
+      let modalCurrentVehicle = null;
+
+      function openVehicleModal(v) {
+        modalCurrentVehicle = v;
+        document.getElementById('modal-vehicle-category').textContent = v.category;
+        document.getElementById('modal-vehicle-name').textContent = v.name;
+        document.getElementById('modal-vehicle-img').src = v.image;
+        document.getElementById('modal-vehicle-img').alt = v.name;
+        document.getElementById('modal-vehicle-desc').textContent = v.description;
+        document.getElementById('modal-vehicle-specs').innerHTML =
+          '<div class="p-3 rounded-sm bg-surface-container-high border border-outline-variant"><span class="block text-label-sm uppercase text-on-surface-variant">Capacity</span><span class="text-body-sm text-on-surface">' + v.passengers + '</span></div>' +
+          '<div class="p-3 rounded-sm bg-surface-container-high border border-outline-variant"><span class="block text-label-sm uppercase text-on-surface-variant">Transmission</span><span class="text-body-sm text-on-surface">' + v.transmission + '</span></div>' +
+          '<div class="p-3 rounded-sm bg-surface-container-high border border-outline-variant"><span class="block text-label-sm uppercase text-on-surface-variant">Fuel</span><span class="text-body-sm text-on-surface">' + v.fuel + '</span></div>' +
+          '<div class="p-3 rounded-sm bg-surface-container-high border border-outline-variant"><span class="block text-label-sm uppercase text-on-surface-variant">Rate</span><span class="text-body-sm text-primary">' + v.rate + '</span></div>';
+        vehicleModal.showModal();
+      }
+
+      document.getElementById('vehicle-modal-close').addEventListener('click', function () { vehicleModal.close(); });
+      document.getElementById('modal-vehicle-book').addEventListener('click', function () {
+        if (modalCurrentVehicle) {
+          vehicleModal.close();
+          selectVehicleForBooking(modalCurrentVehicle.name);
+        }
+      });
+      document.getElementById('modal-vehicle-whatsapp').addEventListener('click', function () {
+        if (modalCurrentVehicle) {
+          const msg = 'Hello LWJ Car Rental, please share availability and rates for ' + modalCurrentVehicle.name + '.';
+          window.open(buildWhatsAppUrl(msg), '_blank', 'noopener,noreferrer');
+        }
+      });
+
+      function selectVehicleForBooking(name) {
+        vehicleSelect.value = name;
+        updateBookingSummary();
+        document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
+      }
+
+      // Live Booking Summary & Form Submission
+      const bookingForm = document.getElementById('booking-form');
+      const bookingError = document.getElementById('booking-error');
+      const confirmModal = document.getElementById('booking-confirm-modal');
+
+      function getSelectedService() {
+        const checked = document.querySelector('input[name="serviceType"]:checked');
+        return checked ? checked.value : 'Self-Drive';
+      }
+
+      function updateBookingSummary() {
+        document.getElementById('summary-vehicle').textContent = vehicleSelect.value || 'Select a vehicle';
+        document.getElementById('summary-service').textContent = getSelectedService();
+        const s = document.getElementById('booking-start').value;
+        const e = document.getElementById('booking-end').value;
+        document.getElementById('summary-dates').textContent = (s && e) ? (s + ' → ' + e) : 'To be selected';
+        document.getElementById('summary-pickup').textContent = document.getElementById('booking-pickup').value || '—';
+        document.getElementById('summary-dropoff').textContent = document.getElementById('booking-dropoff').value || '—';
+      }
+
+      bookingForm.addEventListener('input', updateBookingSummary);
+      bookingForm.addEventListener('change', updateBookingSummary);
+
+      function composeBookingWhatsAppMessage() {
+        return 'Hello LWJ Car Rental, I would like to submit a Booking Request:%0A' +
+          '• Vehicle: ' + (vehicleSelect.value || 'Not specified') + '%0A' +
+          '• Service: ' + getSelectedService() + '%0A' +
+          '• Dates: ' + (document.getElementById('booking-start').value || 'TBD') + ' to ' + (document.getElementById('booking-end').value || 'TBD') + '%0A' +
+          '• Pickup: ' + (document.getElementById('booking-pickup').value || 'TBD') + '%0A' +
+          '• Drop-off: ' + (document.getElementById('booking-dropoff').value || 'TBD') + '%0A' +
+          '• Name: ' + (document.getElementById('booking-name').value || 'TBD') + '%0A' +
+          '• WhatsApp: ' + (document.getElementById('booking-whatsapp').value || 'TBD') + '%0A' +
+          '• Notes: ' + (document.getElementById('booking-notes').value || 'None');
+      }
+
+      document.getElementById('summary-whatsapp-btn').addEventListener('click', function () {
+        const cleanNum = (settings.whatsappNumber || '').replace(/[^0-9]/g, '');
+        const msg = composeBookingWhatsAppMessage();
+        const url = cleanNum ? 'https://wa.me/' + cleanNum + '?text=' + msg : 'https://wa.me/?text=' + msg;
+        window.open(url, '_blank', 'noopener,noreferrer');
+      });
+
+      bookingForm.addEventListener('submit', function (ev) {
+        ev.preventDefault();
+        bookingError.classList.add('hidden');
+
+        const vehicle = vehicleSelect.value;
+        const start = document.getElementById('booking-start').value;
+        const end = document.getElementById('booking-end').value;
+        const pickup = document.getElementById('booking-pickup').value.trim();
+        const dropoff = document.getElementById('booking-dropoff').value.trim();
+        const name = document.getElementById('booking-name').value.trim();
+        const whatsapp = document.getElementById('booking-whatsapp').value.trim();
+        const email = document.getElementById('booking-email').value.trim();
+        const notes = document.getElementById('booking-notes').value.trim();
+
+        if (!vehicle || !start || !end || !pickup || !dropoff || !name || !whatsapp || !email) {
+          bookingError.textContent = 'Please complete all required booking request fields before submitting.';
+          bookingError.classList.remove('hidden');
+          return;
+        }
+        if (end < start) {
+          bookingError.textContent = 'Return date must be on or after the rental start date.';
+          bookingError.classList.remove('hidden');
+          return;
+        }
+
+        const req = {
+          id: 'REQ-' + Date.now().toString().slice(-6),
+          vehicle: vehicle,
+          serviceType: getSelectedService(),
+          startDate: start,
+          returnDate: end,
+          pickupLocation: pickup,
+          dropoffLocation: dropoff,
+          fullName: name,
+          whatsappNumber: whatsapp,
+          email: email,
+          notes: notes,
+          status: 'Pending Confirmation',
+          createdAt: new Date().toISOString()
+        };
+
+        const existing = safeGet('lwj_bookings', []);
+        existing.unshift(req);
+        safeSet('lwj_bookings', existing);
+
+        document.getElementById('confirm-summary-box').innerHTML =
+          '<p><strong>Reference:</strong> ' + req.id + '</p>' +
+          '<p><strong>Vehicle:</strong> ' + req.vehicle + '</p>' +
+          '<p><strong>Dates:</strong> ' + req.startDate + ' to ' + req.returnDate + '</p>' +
+          '<p><strong>Service:</strong> ' + req.serviceType + '</p>';
+
+        const cleanNum = (settings.whatsappNumber || '').replace(/[^0-9]/g, '');
+        const msg = composeBookingWhatsAppMessage();
+        document.getElementById('confirm-whatsapp-link').href = cleanNum ? 'https://wa.me/' + cleanNum + '?text=' + msg : 'https://wa.me/?text=' + msg;
+
+        confirmModal.showModal();
+      });
+
+      document.getElementById('confirm-modal-close').addEventListener('click', function () { confirmModal.close(); });
+      document.getElementById('confirm-modal-done').addEventListener('click', function () { confirmModal.close(); });
+
+      // Gallery Lightbox
+      const galleryModal = document.getElementById('gallery-modal');
+      document.querySelectorAll('.gallery-item').forEach(function (item) {
+        item.addEventListener('click', function () {
+          document.getElementById('gallery-modal-img').src = item.getAttribute('data-gallery-src');
+          document.getElementById('gallery-modal-caption').textContent = item.getAttribute('data-gallery-caption');
+          galleryModal.showModal();
+        });
+      });
+      document.getElementById('gallery-modal-close').addEventListener('click', function () { galleryModal.close(); });
+
+      // Contact Form
+      const contactForm = document.getElementById('contact-form');
+      const contactFeedback = document.getElementById('contact-feedback');
+      contactForm.addEventListener('submit', function (ev) {
+        ev.preventDefault();
+        const cname = document.getElementById('contact-name').value.trim();
+        const cphone = document.getElementById('contact-phone').value.trim();
+        const cemail = document.getElementById('contact-email').value.trim();
+        const csubj = document.getElementById('contact-subject').value.trim();
+        const cmsg = document.getElementById('contact-message').value.trim();
+
+        contactFeedback.classList.remove('hidden', 'bg-error/15', 'border-error', 'text-error', 'bg-success/15', 'border-success', 'text-success');
+
+        if (!cname || !cphone || !cemail || !csubj || !cmsg) {
+          contactFeedback.textContent = 'Please complete all required contact fields.';
+          contactFeedback.classList.add('bg-error/15', 'border-error', 'text-error');
+          return;
+        }
+
+        const enquiries = safeGet('lwj_enquiries', []);
+        enquiries.unshift({
+          id: 'ENQ-' + Date.now().toString().slice(-6),
+          name: cname,
+          phone: cphone,
+          email: cemail,
+          subject: csubj,
+          message: cmsg,
+          createdAt: new Date().toISOString()
+        });
+        safeSet('lwj_enquiries', enquiries);
+
+        contactFeedback.textContent = 'Thank you, ' + cname + '. Your enquiry has been logged for our team.';
+        contactFeedback.classList.add('bg-success/15', 'border-success', 'text-success');
+        contactForm.reset();
+      });
+
+      // Global WhatsApp Triggers
+      function openGeneralWhatsApp() {
+        const msg = 'Hello LWJ Car Rental, I would like to enquire about your luxury vehicle rental services.';
+        window.open(buildWhatsAppUrl(msg), '_blank', 'noopener,noreferrer');
+      }
+      document.getElementById('floating-whatsapp-btn').addEventListener('click', openGeneralWhatsApp);
+      document.getElementById('contact-whatsapp-btn').addEventListener('click', openGeneralWhatsApp);
+      document.getElementById('footer-whatsapp-btn').addEventListener('click', openGeneralWhatsApp);
+
+      // Mobile Drawer
+      const mobileDrawer = document.getElementById('mobile-drawer');
+      document.getElementById('mobile-menu-open').addEventListener('click', function () { mobileDrawer.showModal(); });
+      document.getElementById('mobile-menu-close').addEventListener('click', function () { mobileDrawer.close(); });
+      document.querySelectorAll('.mobile-nav-link').forEach(function (link) {
+        link.addEventListener('click', function () { mobileDrawer.close(); });
+      });
+
+      // Init
+      populateVehicleSelect();
+      renderFleet();
+      updateBookingSummary();
+    })();
+  </script>
+
+
+</body></html>
